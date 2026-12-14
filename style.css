@@ -576,4 +576,12 @@ footer p {
         padding: 60px 6%;
     }
 }
-
+.project-image {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background-color: #ffffff;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
