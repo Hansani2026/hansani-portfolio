@@ -704,3 +704,28 @@ footer p {
     background: #7dd3fc;
 }
 
+/* Navigation Hover Effect */
+nav a {
+    position: relative;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background: #38bdf8;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
