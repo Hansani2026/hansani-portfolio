@@ -682,3 +682,25 @@ footer p {
         max-width: 220px;
     }
 }
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background: #38bdf8;
+    color: #071426;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    transform: translateY(-5px);
+    background: #7dd3fc;
+}
+
