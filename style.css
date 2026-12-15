@@ -591,26 +591,53 @@ footer p {
     box-shadow: 0 0 20px #38bdf8,
                 0 0 35px rgba(56, 189, 248, 0.5);
 }
+
 /* CV Section */
+
+.cv-section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.cv-section h2 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
 .cv-content {
     background: #0e223b;
-    padding: 35px;
+    padding: 40px 30px;
     border-radius: 15px;
     text-align: center;
     max-width: 650px;
     margin: 30px auto;
     border: 1px solid rgba(56, 189, 248, 0.2);
+    transition: 0.3s ease;
+}
+
+.cv-content:hover {
+    border-color: #38bdf8;
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.12);
 }
 
 .cv-content h3 {
     color: #38bdf8;
+    font-size: 24px;
     margin-bottom: 15px;
 }
 
 .cv-content p {
     color: #cbd5e1;
-    line-height: 1.7;
+    line-height: 1.8;
     margin-bottom: 25px;
+}
+
+.cv-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .cv-button {
@@ -621,7 +648,7 @@ footer p {
     border-radius: 8px;
     text-decoration: none;
     font-weight: bold;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .cv-button:hover {
@@ -629,3 +656,29 @@ footer p {
     transform: translateY(-3px);
 }
 
+.cv-download {
+    background: transparent;
+    color: #38bdf8;
+    border: 2px solid #38bdf8;
+}
+
+.cv-download:hover {
+    background: #38bdf8;
+    color: #071426;
+}
+
+@media (max-width: 768px) {
+    .cv-content {
+        padding: 30px 20px;
+    }
+
+    .cv-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cv-button {
+        width: 100%;
+        max-width: 220px;
+    }
+}
