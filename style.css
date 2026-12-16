@@ -770,4 +770,11 @@ section.show,
     color: #38bdf8;
     font-weight: bold;
 }
+/* Blue Line Between Sections */
+section:not(#home) {
+    border-bottom: 1px solid rgba(56, 189, 248, 0.5);
+    box-shadow: 0 4px 12px rgba(56, 189, 248, 0.08);
+}
+
+
 
