@@ -751,4 +751,23 @@ section.show,
     opacity: 1;
     transform: translateY(0);
 }
+/* Professional Footer */
+.footer {
+    background: #0a1b30;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+    border-top: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.footer span {
+    color: #38bdf8;
+    font-weight: bold;
+}
 
