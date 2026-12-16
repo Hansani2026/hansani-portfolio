@@ -15,3 +15,23 @@ backToTop.addEventListener("click", function () {
         behavior: "smooth"
     });
 });
+
+// Scroll Reveal Animation
+const revealSections = document.querySelectorAll(
+    "section, .education, .skills, .contact, .experience-section, .cv-section"
+);
+
+const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.1
+});
+
+revealSections.forEach(section => {
+    revealObserver.observe(section);
+});
