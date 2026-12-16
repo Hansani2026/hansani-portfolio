@@ -729,3 +729,26 @@ nav a:hover::after {
     width: 100%;
 }
 
+/* Professional Scroll Reveal Animation */
+section,
+.education,
+.skills,
+.contact,
+.experience-section,
+.cv-section {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.9s ease,
+                transform 0.9s ease;
+}
+
+section.show,
+.education.show,
+.skills.show,
+.contact.show,
+.experience-section.show,
+.cv-section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
