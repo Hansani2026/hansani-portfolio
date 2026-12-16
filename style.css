@@ -776,5 +776,26 @@ section:not(#home) {
     box-shadow: 0 4px 12px rgba(56, 189, 248, 0.08);
 }
 
+/* Mobile Navigation */
+@media (max-width: 768px) {
 
+    header {
+        padding: 15px 4%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+}
 
