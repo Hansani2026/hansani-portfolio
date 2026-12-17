@@ -1223,3 +1223,158 @@ section:not(#home) {
         padding: 22px;
     }
 }
+
+/* EDUCATION SECTION - PROFESSIONAL DESIGN */
+
+.education {
+    padding: 90px 8%;
+    background: #071426;
+}
+
+.education-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.education-subtitle {
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.education .section-title {
+    color: #ffffff;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.education .section-title span {
+    color: #38bdf8;
+}
+
+.education-description {
+    color: #9fb5c9;
+    font-size: 15px;
+}
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.education-card {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    padding: 35px;
+    background: linear-gradient(145deg, #102943, #0b1d31);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 16px;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+.education-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #38bdf8, transparent);
+}
+
+.education-card:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+    box-shadow: 0 12px 30px rgba(56, 189, 248, 0.12);
+}
+
+.education-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(56, 189, 248, 0.1);
+    border-radius: 12px;
+    font-size: 27px;
+    margin-bottom: 22px;
+}
+
+.education-label {
+    display: inline-block;
+    color: #38bdf8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.education-card h3 {
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.education-card h4 {
+    color: #38bdf8;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: #bdcddd;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.education-tag {
+    display: inline-block;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 20px;
+    padding: 7px 15px;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+.school-qualifications {
+    margin-top: 18px;
+    padding-left: 15px;
+    border-left: 2px solid #38bdf8;
+}
+
+.school-qualifications p {
+    margin-bottom: 14px;
+}
+
+/* Education Responsive Design */
+
+@media (max-width: 768px) {
+
+    .education {
+        padding: 65px 6%;
+    }
+
+    .education .section-title {
+        font-size: 30px;
+    }
+
+    .education-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .education-card {
+        padding: 27px;
+    }
+}
+
