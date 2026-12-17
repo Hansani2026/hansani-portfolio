@@ -1101,3 +1101,125 @@ section:not(#home) {
         opacity: 0;
     }
 }
+
+/* ABOUT SECTION - PROFESSIONAL DESIGN */
+
+#about {
+    padding: 90px 8%;
+    background: #091a2e;
+}
+
+#about .about-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+#about .about-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+#about .about-subtitle {
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+#about h2 {
+    color: #ffffff;
+    font-size: 36px;
+    margin-bottom: 0;
+}
+
+#about h2 span {
+    color: #38bdf8;
+}
+
+#about .about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+#about .about-text {
+    padding: 30px;
+    background: #0e223b;
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    border-radius: 15px;
+}
+
+#about .about-text h3 {
+    color: #38bdf8;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+#about .about-text p {
+    color: #bdcddd;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+#about .about-text p:last-child {
+    margin-bottom: 0;
+}
+
+#about .about-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#about .about-card {
+    padding: 22px;
+    background: #0e223b;
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+#about .about-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+#about .about-icon {
+    font-size: 25px;
+}
+
+#about .about-card h3 {
+    color: #ffffff;
+    font-size: 17px;
+    margin: 10px 0 6px;
+}
+
+#about .about-card p {
+    color: #9fb5c9;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    #about {
+        padding: 65px 6%;
+    }
+
+    #about .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    #about .about-heading {
+        margin-bottom: 30px;
+    }
+
+    #about h2 {
+        font-size: 30px;
+    }
+
+    #about .about-text {
+        padding: 22px;
+    }
+}
