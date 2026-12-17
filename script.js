@@ -35,3 +35,21 @@ const revealObserver = new IntersectionObserver(entries => {
 revealSections.forEach(section => {
     revealObserver.observe(section);
 });
+
+// Typing Animation
+const typingText = document.getElementById("typing-text");
+
+if (typingText) {
+    const text = "Aspiring Data Analyst";
+    let index = 0;
+
+    function typeText() {
+        if (index < text.length) {
+            typingText.textContent += text.charAt(index);
+            index++;
+            setTimeout(typeText, 100);
+        }
+    }
+
+    typeText();
+}
